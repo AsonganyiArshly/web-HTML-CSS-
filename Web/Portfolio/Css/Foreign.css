@@ -1,0 +1,25 @@
+.main{
+    text-align: justify;
+    line-height: 1.5rem;
+    padding: 2rem 1.5rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navcarosel{
+    background-image:  linear-gradient(210deg, rgba(20, 32, 43, 1),70%, rgba(250, 240, 250, 0.5)), url('/Image/earth-11595_1920.jpg');
+}
+.navbar:hover{
+    background-color: rgba(20, 32, 43,0.7);
+}
+footer{
+    text-align: center;
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 2rem;
+    padding: 2rem 0;
+    background-color: rgb(20, 32, 43);
+}
+a{
+    text-decoration: none;
+    color: #fff;
+    list-style-type: none;
+}

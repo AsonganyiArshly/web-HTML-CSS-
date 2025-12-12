@@ -1,0 +1,301 @@
+/*  ----CODE BY ASONGANYI ARSHLY 
+    ---DONE ON FRIDAY 20 AUGUST 2021 
+    ---- FIRST  CODE DONE TO LINK 2 PAGES 
+    ----- USES FLEX AND GRID TO PRODUCE PAGE LAYOUT A PAGE
+    ----THE HERALD NEWS PAPER 
+*/
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --backgrd:rgb(20, 32, 43);
+
+}
+
+.container{
+   
+    margin-left: 18rem;
+}
+ .main .sidebar{
+    position: fixed;
+       
+   background-color: var(--backgrd);
+   color: #fff;
+    height: 100vh;
+    width: 17rem;
+ 
+    
+    padding-top: 3rem;
+
+}
+ .photo img{
+    height: 8rem;
+    width: 8rem;
+    border-radius: 50%;
+    margin: auto;
+  
+
+}
+.brand{
+    font-weight: 0.5rem;
+    font-size: 1.5rem;
+}
+.photo{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* align-content: center; */
+
+    padding: 2rem 0;
+    /* align-self: center */
+}
+.photo p{
+    padding-top: 1rem;
+}
+.list{
+    
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+.brand{
+    display: flex;
+    justify-content: center;
+}
+.wrap{
+    cursor: pointer;
+    padding: 1rem 0;
+   
+}
+.wrap a{
+
+    padding-left:  1rem;
+    color: #fff;
+    
+  
+    text-decoration: none;
+}
+
+.navbar{
+   
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+    background-color: transparent;
+    
+}
+
+.navmiddle{
+    flex: 1.5;
+}
+
+
+.navbar>*{
+   transition: 1s;
+   line-height: 75px; 
+   /* flex: 1; */
+   /* border: 2px solid white; */
+  
+} 
+.navbar a{
+    /* text-align: center; */
+   list-style-type: none;
+   /* flex: 1; */
+}
+.navbar .navend{
+    
+
+    text-align: right;
+    padding: 0 1rem;
+}
+.navend a{
+    list-style-type: none;
+    text-decoration: none;
+    color: #fff;
+}
+.navbar .navbegin{
+    text-align: left;
+    padding: 0 1rem;
+}
+
+.navmiddle a{
+    display: inline-block;
+    text-decoration: none;
+    list-style-type: none;
+    color: #fff;
+}
+
+.navcarosel{
+    color: #fff;
+    text-align: center;
+    /* padding: 13rem; */
+    background-image:  linear-gradient(210deg, rgba(20, 32, 43, 1),70%, rgba(250, 240, 250, 0.5)), url('/Image/man-6542646_1920.jpg');
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-size:100% 100%;
+   
+}
+.carosel{
+    /* padding: 13rem; */
+     display: flex;
+    min-height:70vh ; 
+     justify-content: center;
+     align-items: center;
+
+}
+.content{
+    padding: 1rem 1rem;
+    text-align: center;
+   
+    
+}
+.news{
+    gap: 1rem;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    -ms-grid-column-align:1rem ;
+    justify-content: space-around;
+    flex-basis: 100%;
+    /* padding: ; */
+}
+.sect{
+    /* gap: 0.5rem; */
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0 0;
+    background-color: grey;
+    border-radius: 2rem;
+    flex: 1;
+  
+}
+.sect button{
+    padding: 1em 2rem;
+    background-color:var(--backgrd);
+    margin-bottom: 1rem;
+    border: 0;
+    /* transition: 3s; */
+}
+.sect button:hover{
+    /* transform: rotatey(180deg); */
+    box-shadow: 0rem 0rem 5px 3px #fff;
+    color: rgb(255, 255, 255);
+    background-color:rgba(20, 32, 43, .5);
+    font-size: .9rem;
+   
+}
+
+.navbar:hover{
+    background-color:var(--backgrd);
+}
+.navbar>*:hover{
+    box-shadow: 0rem 0rem 5px 3px #fff;
+    font-size: 1.25rem;
+}
+.sect >*{
+
+    line-height: 2rem;
+   padding-bottom: 0.5rem;
+    color: rgb(255, 255, 255);
+}
+.sect h3{
+    padding-top: 1rem;
+    border-radius: 2rem 2rem 0 0;
+    background-color: var(--backgrd);
+}
+.sect a{
+    text-decoration: none;
+    color: #fff;
+    list-style-type: none;
+}
+.row{
+    color: #fff;
+    display: none;
+}
+@keyframes drop{
+    0%{right:-800px;}
+
+    100%{right: 0;}
+}
+
+.both h5{
+    position: relative;
+    animation-name: drop;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+@media screen and (max-width: 700px) {
+
+
+    .news{
+      
+        grid-template-columns: auto ;
+        grid-gap:3rem;
+        /* box-shadow: 0 2px 2rem rgba(0,0,0,.3); */
+    }
+    .main .sidebar .row {
+        
+        display: contents  !important;
+      
+    }
+   
+
+    .brand{
+     
+        margin-left: auto;
+    }
+    .photo img{
+        
+        height: 3rem;
+        width: 3rem;
+     
+    }
+    .photo{
+        border: 1px solid blue;
+        margin-left: auto;
+        height: 1rem;
+        width: 3rem;
+        margin-top: 0;
+      
+    }
+    .photo p,.photo small,hr{
+        display: none;
+    }
+    .main .sidebar{
+        padding: 0;
+        
+        position: relative;
+        height: 3rem;
+       
+        width: 100vw;
+    } 
+    .list{
+            display: none;
+        }
+    
+    .container{
+        margin-left: 0;
+    }
+   
+   .first-block{
+       display: flex;
+    align-items: center;
+    border: 2px solid #fff;
+    
+   }
+}
+
+@media screen and (min-width: 700px ) and (max-width: 950px ){
+    .news{
+        
+        grid-template-columns: auto auto ; 
+        
+    }
+}
+
